@@ -1,0 +1,22 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+client_secrets.json
+token.json
+output/
+logs/
+state/*.sqlite3
+.DS_Store
+
+# Local environment files
+.env.*
+!.env.example
+
+# Local databases and credentials
+*.sqlite3
+*.db
+credentials.json
+
+# Python environments
+venv/
